@@ -148,3 +148,37 @@ The available source does not establish a complete contributor record. Preserve 
 ## License
 
 No license has been selected yet.
+## Problem Solved
+
+This prototype rejects configured harmful phrases in submitted content before persistence or display.
+
+## Intended Users
+
+Developers evaluating server-side text moderation and administrators maintaining a controlled synthetic rule set.
+
+## Implemented Features
+
+- Server-side phrase filtering with prepared database access.
+- Authenticated rule-management and CSRF-protected mutations.
+- Arabic/Unicode and boundary-focused moderation/security checks.
+
+## Partially Implemented Features
+
+- The heuristic rule engine does not provide contextual semantic moderation.
+- Browser and disposable-database integration evidence remains limited.
+
+## Environment Configuration
+
+Use the documented local environment placeholders; never commit database credentials.
+
+## Running the Application
+
+Configure a disposable local PHP/MySQL environment, then serve the project through a PHP-capable web server.
+
+## Current Status
+
+Functional prototype. Audited completion: 66% as of 2026-07-22.
+
+## License Status
+
+No license has been selected yet.
